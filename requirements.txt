@@ -1,0 +1,12 @@
+# Narrative Stress Test Engine
+# Python 3.10+
+
+# LLM integration
+requests>=2.28.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Optional: For testing
+# pytest>=7.0.0
+# pytest-cov>=4.0.0
